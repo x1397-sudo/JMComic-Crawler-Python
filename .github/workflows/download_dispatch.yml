@@ -125,16 +125,16 @@ jobs:
           cd ./usage/
           python workflow_download.py
 
-      - name: 压缩文件
-        run: |
-          cd $JM_DOWNLOAD_DIR
-          tar -zcvf "../$ZIP_NAME" ./
-          mv "../$ZIP_NAME" .
+      #- name: 压缩文件
+       # run: |
+        #  cd $JM_DOWNLOAD_DIR
+         # tar -zcvf "../$ZIP_NAME" ./
+          #mv "../$ZIP_NAME" .
 
       - name: 上传结果
         uses: actions/upload-artifact@v4
         with:
           name: ${{ env.UPLOAD_NAME }}
-          path: ${{ env.JM_DOWNLOAD_DIR }}/${{ env.ZIP_NAME }}
+          path: ${{ env.JM_DOWNLOAD_DIR }}
           if-no-files-found: error
           retention-days: 90
