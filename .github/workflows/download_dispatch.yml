@@ -28,7 +28,7 @@ on:
       DIR_RULE:
         type: string
         description: 下载文件夹规则（dir_rule.rule）。默认使用配置文件的 'Atitle'。
-        default: ''
+        default: 'Atitle'
         required: false
 
       PDF_OPTION:
@@ -123,7 +123,7 @@ jobs:
       - name: 运行下载脚本
         run: |
           cd ./usage/
-          python workflow_download.py --thread 1
+          python workflow_download.py
 
       - name: 压缩文件
         run: |
