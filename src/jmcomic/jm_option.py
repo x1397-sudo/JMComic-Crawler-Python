@@ -69,7 +69,7 @@ class DirRule:
         base_dir = JmcomicText.parse_to_abspath(base_dir)
         self.base_dir = base_dir
         self.rule_dsl = rule
-        self.normalize_zh = normalize_zh
+        self.normalize_zh = 'zh-tw'
         self.parser_list: List[Tuple[str, Callable]] = self.get_rule_parser_list(rule)
 
     def decide_image_save_dir(self,
