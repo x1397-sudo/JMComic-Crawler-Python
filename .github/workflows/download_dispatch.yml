@@ -30,6 +30,7 @@ on:
         description: 下载文件夹规则（dir_rule.rule）。默认使用配置文件的 'Atitle'。
         default: 'Atitle'
         required: false
+        normalize_zh: zh-tw
 
       PDF_OPTION:
         description: '是否要下载后将图片合并为pdf文件'
